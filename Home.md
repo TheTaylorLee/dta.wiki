@@ -1,5 +1,5 @@
 ## Workflow Diagram
-- This diagram illustrates the workflow of the primary functions making up docker-transcodeautomation container.
+- This diagram illustrates the workflow of the primary functions making up the docker-transcodeautomation container.
 
 ***
 
